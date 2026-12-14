@@ -6,7 +6,7 @@ For educational purposes only. The user is responsible.
 
 > Dynamic, fast & friendly Hotmail/Outlook account checker
 
-[</>[ Features
+[</>] Features
 - [+] Fully dynamic – grabs fresh PPFT tokens every time
 - [+] Multi‑threaded (up to 500 threads)
 - [+] Optional delay to avoid IP bans
