@@ -369,20 +369,20 @@ def generateReport(stats, startTime, cfg):
     success_rate = (stats['valid'] / stats['total'] * 100) if stats['total'] > 0 else 0
     speed = stats['total'] / elapsed if elapsed > 0 else 0
     report = f"""
-╔══════════════════════════════════════════════════════════════╗
-║                      CHECK REPORT                            ║
-╠══════════════════════════════════════════════════════════════╣
-║ Total Accounts:      {stats['total']}
-║ Valid (No 2FA):      {stats['valid']}
-║ 2FA Required:        {stats['2fa']}
-║ Invalid/Failed:      {stats['invalid']}
-║ Success Rate:        {success_rate:.2f}%
-║ Time Elapsed:        {elapsed:.2f} seconds
-║ Speed:               {speed:.2f} acc/sec
-║ Threads Used:        {cfg['threads']}
-║ Proxies Used:        {'Yes' if cfg['use_proxies'] else 'No'}
-║ Delay Enabled:       {'Yes' if cfg['delay_enabled'] else 'No'}
-╚══════════════════════════════════════════════════════════════╝
+══════════════════════════════════════════════════════════════
+                      CHECK REPORT                            
+══════════════════════════════════════════════════════════════
+ Total Accounts:      {stats['total']}
+ Valid (No 2FA):      {stats['valid']}
+ 2FA Required:        {stats['2fa']}
+ Invalid/Failed:      {stats['invalid']}
+ Success Rate:        {success_rate:.2f}%
+ Time Elapsed:        {elapsed:.2f} seconds
+ Speed:               {speed:.2f} acc/sec
+ Threads Used:        {cfg['threads']}
+ Proxies Used:        {'Yes' if cfg['use_proxies'] else 'No'}
+ Delay Enabled:       {'Yes' if cfg['delay_enabled'] else 'No'}
+══════════════════════════════════════════════════════════════
 """
     with open('report.txt', 'w', encoding='utf-8') as f:
         f.write(report)
